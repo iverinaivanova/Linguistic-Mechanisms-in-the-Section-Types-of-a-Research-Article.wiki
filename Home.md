@@ -9,19 +9,10 @@ More than 20,000 research articles from the ACL Anthology Corpus were analysed f
 
 ## Linguistic Features Under Consideration
 * Nominalization
-> NP Count
-> NP Length
-> NP Complexity
 * Self-Mentions
 * Hedging
-> Passive Voice
-> Modal auxiliary verbs
-> Modal lexical verbs
-> Evaluative and Nonevaluative language 
 * Cohesion
-**Coherence
-**Lexical Repetitions
-**Explicit Connectives
+
 
 
 
