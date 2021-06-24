@@ -1,1 +1,0 @@
-## Possible Applications of the Research Results
