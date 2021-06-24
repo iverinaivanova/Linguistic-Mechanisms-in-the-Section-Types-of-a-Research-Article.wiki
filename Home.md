@@ -19,9 +19,9 @@ More than 20,000 research articles from the ACL Anthology Corpus were analysed f
 > Modal lexical verbs
 > Evaluative and Nonevaluative language 
 * Cohesion
-> Coherence
-> Lexical Repetitions
-> Explicit Connectives
+**Coherence
+**Lexical Repetitions
+**Explicit Connectives
 
 
 
